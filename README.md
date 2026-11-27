@@ -1,12 +1,11 @@
 ```markdown name=README.md
 # House Price Prediction
 
+A practical machine learning application that predicts house prices from property area using Python, Flask, scikit-learn, Pandas, and NumPy.
+
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
-[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-
-A practical machine learning application that estimates house prices from property area. Built with Python, scikit-learn, and Flask, this project demonstrates how data can become a simple, useful, and accessible prediction experience.
 
 <p align="center">
   <a href="https://github.com/rizwanashafi/house_price">
